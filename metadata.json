@@ -1,0 +1,5 @@
+{
+  "name": "AI Story Weaver",
+  "description": "An AI-powered storybook writer that generates complete stories with visually consistent images based on user ideas and selected genres. It uses Gemini to craft narratives and the Nano Banana model to create and adapt illustrations, all presented in a striking Neo-Brutalism style.",
+  "requestFramePermissions": []
+}
